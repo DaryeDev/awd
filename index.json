@@ -5,7 +5,7 @@
     {
       "id": "me.kuniklo.micdemo",
       "version": "1.0.0",
-      "digest": "b58ea1a1a4e5f928278dd7ef0cf7da93facb3cdda18a7f725472743e5c5b2502",
+      "digest": "02c2b03b0d949d1cdd48801f6b99811281519df24177e5fa9b69401ef89b76fc",
       "url": "https://github.com/DaryeDev/awd/releases/download/me.kuniklo.micdemo-v1.0.0/me.kuniklo.micdemo.kPlugin",
       "size": 4054,
       "status": "active",
@@ -17,7 +17,8 @@
         "en": "Adds a tray button that records 5 seconds from the microphone and plays the clip back.",
         "es": "Añade un botón en la bandeja que graba 5 segundos del micrófono y reproduce el clip."
       },
-      "publishedAt": "2026-12-17T20:08:04.638Z",
+      "publishedAt": "2026-12-17T20:10:10.854Z",
+      "summary": "hola",
       "icon": "plugins/me.kuniklo.micdemo/icon.svg"
     }
   ]
